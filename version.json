@@ -1,15 +1,13 @@
 {
-  "version": "1.0.0",
-  "date": "2026-12-08",
+  "version": "1.0.1",
+  "date": "2026-12-10",
   "notes": [
-    "Bản phát hành đầu tiên: chuyển đổi audio/video/ảnh/PDF/Word hàng loạt.",
-    "Video Frames: xem từng frame, lưu 1 frame hoặc xuất nhiều frame.",
-    "Sửa ảnh: crop, xoay, lật, đổi cỡ, chỉnh màu, filter.",
-    "REC: quay màn hình kèm âm thanh máy/micro, chụp ảnh màn hình, phím tắt toàn cục.",
-    "Tự cập nhật: app tự tải bản mới và cài khi mở lại."
+    "Video Frames và Sửa ảnh: ảnh/video dọc (9:16) hiện đủ khung hình, không còn bị cắt.",
+    "Video Frames: thêm lựa chọn «Chỉ frame này» khi xuất — lưu 1 ảnh tại giây đang xem thẳng vào thư mục đầu ra.",
+    "Video Frames: (tuỳ chọn) kéo chuột trên ảnh để chọn vùng, «Lưu vùng chọn» chỉ lưu đúng vùng đó (độ phân giải gốc)."
   ],
-  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.0/K-Konvert-1.0.0.zip",
-  "sha256": "16fbc5cc506c789c77cf239025fd55be0f52ea82dcfeab6553cdccdd36c9c704",
-  "size": 146684602,
-  "sig": "W_HHsVNBD4XbZwZ3z_jAMRvu3H3c2WtvDTo6dNzNblDPRzTFSQWytgKU7_M7rTd_cWtA_pgQoW1-ClmegoMHDA"
+  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.1/K-Konvert-1.0.1.zip",
+  "sha256": "b9c5df0910ae77c12bdfcaaa54092170432f831c8206192f63bf5cc34ebe8302",
+  "size": 146696378,
+  "sig": "D-_PpbGXqHPFrnRezUl6omdcw1Hc70Jyq-gxuhqRGX_LjO4c0O2ppjcAKhM5z6S1HpqWhsV2xZDoSvwmSCIoCA"
 }
