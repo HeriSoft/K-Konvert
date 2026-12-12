@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
-  "date": "2026-12-10",
+  "version": "1.0.2",
+  "date": "2026-12-12",
   "notes": [
-    "Video Frames và Sửa ảnh: ảnh/video dọc (9:16) hiện đủ khung hình, không còn bị cắt.",
-    "Video Frames: thêm lựa chọn «Chỉ frame này» khi xuất — lưu 1 ảnh tại giây đang xem thẳng vào thư mục đầu ra.",
-    "Video Frames: (tuỳ chọn) kéo chuột trên ảnh để chọn vùng, «Lưu vùng chọn» chỉ lưu đúng vùng đó (độ phân giải gốc)."
+    "Menu chuột phải: chọn file/thư mục trong Explorer → «Chuyển đổi bằng K-Konvert», nhiều file vào chung 1 cửa sổ; bật bằng công tắc «Hiện trong menu chuột phải» ở thanh bên (Windows 11: trong «Show more options»).",
+    "Kéo file thả lên K-Konvert.exe cũng đưa file vào tab Chuyển đổi.",
+    "Mở K-Konvert lần 2 không còn báo lỗi, đưa cửa sổ đang mở lên trước."
   ],
-  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.1/K-Konvert-1.0.1.zip",
-  "sha256": "b9c5df0910ae77c12bdfcaaa54092170432f831c8206192f63bf5cc34ebe8302",
-  "size": 146696378,
-  "sig": "D-_PpbGXqHPFrnRezUl6omdcw1Hc70Jyq-gxuhqRGX_LjO4c0O2ppjcAKhM5z6S1HpqWhsV2xZDoSvwmSCIoCA"
+  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.2/K-Konvert-1.0.2.zip",
+  "sha256": "7f79446fc3cd65b4c6e65d5bf8b217f7b38b65ab5eb230faef4d0e8aee08c44f",
+  "size": 146741382,
+  "sig": "Q1GbnFuhrTPLX8Pyx2OwJQ9jVdJW6G03hCM95htQZB9pOdFfXJogN-e8q01ceYlpU8PkmbmDhWaECP4yJ3guAA"
 }
