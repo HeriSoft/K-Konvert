@@ -1,13 +1,15 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "date": "2026-12-22",
   "notes": [
-    "SoundFx (mới): nghe thử micro, ghi âm WAV/MP3, SoundPad có phím tắt; bản Pro đưa được âm thanh máy và SoundPad vào mic (cần tự cài cáp âm thanh ảo, ví dụ VB-CABLE).",
-    "Line2D (mới): avatar 2D cho streamer, cử động theo webcam, micro hoặc chuột, có phím biểu cảm Ctrl+Alt+1 đến 9. Mở tệp .line2d xuất từ iDraw, có sẵn avatar mẫu.",
-    "Line2D: phát sang OBS với nền trong suốt; bản Pro phát được qua «K-Konvert Virtual Camera» trên màu nền tự chọn."
+    "Tab Line2D đổi tên thành Avatar 2D. Tệp avatar vẫn là .line2d, tệp cũ mở bình thường.",
+    "Avatar 2D: 7 biểu cảm có sẵn cho mọi avatar (đỏ mặt, khóc, giận, đổ mồ hôi, ngạc nhiên, nháy mắt, nhắm mắt), bật bằng nút hoặc phím Ctrl+Alt+1 đến 9.",
+    "Avatar 2D: biểu cảm tự vẽ trong iDraw thay được mắt, miệng và lông mày gốc; trùng loại thì thay cho biểu cảm có sẵn.",
+    "Avatar 2D: kết nối Voice Studio, nhập chữ để avatar đọc và tự khớp miệng.",
+    "Avatar 2D: nhận avatar gửi thẳng từ iDraw; kéo tệp .line2d thả lên K-Konvert.exe cũng mở được."
   ],
-  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.4/K-Konvert-1.0.4.zip",
-  "sha256": "a11fdd21e262b856199bb1510218a3e9b31d917a0554959162246b39ea55466f",
-  "size": 154605881,
-  "sig": "a9f7fuPopChk4fUot_MhnyKJeHPy69OGSj2zknEW1jXl8qFsRUpU650BXVT0P301x-6zVcslqA9IumU5Pp8bBA"
+  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.5/K-Konvert-1.0.5.zip",
+  "sha256": "d0cb21e870b8f9f52a24ca6b8c5a2133970b1f1f76644c2e472ff6ec4c2bcafc",
+  "size": 154636356,
+  "sig": "ALFE78LuJZJX2iDSzgZIzaKnATBymopx_3Gwae6IYWB7W9bOXk7FssUxB1Sg6mk0UUse_S98IKIbaxY1OzpeAw"
 }
