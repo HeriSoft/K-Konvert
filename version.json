@@ -1,14 +1,13 @@
 {
-  "version": "1.0.3",
-  "date": "2026-12-19",
+  "version": "1.0.4",
+  "date": "2026-12-22",
   "notes": [
-    "Camera ảo: trang web và app (Chrome, Edge, trình duyệt Karen, Meet…) nhận được «K-Konvert Virtual Camera» kể cả khi K-Konvert chưa phát hình, không còn báo lỗi camera. Chưa phát hình thì hiện khung đen, bấm Bắt đầu là có hình ngay.",
-    "Camera ảo: thêm Phóng to (tới 400%), cắt khung bằng cách kéo chuột trên khung xem trước, và Phủ màu (blend: Thường / Nhân / Screen, chỉnh mức phủ). Đổi ngay khi đang phát.",
-    "Camera ảo: thêm Làm đẹp — Mịn da và Sáng da, chỉ áp dụng lên vùng da, giữ nét mắt, mày, tóc.",
-    "Nếu camera ảo vẫn lỗi sau khi cập nhật: đóng hẳn trình duyệt / Zoom rồi mở lại."
+    "SoundFx (mới): nghe thử micro, ghi âm WAV/MP3, SoundPad có phím tắt; bản Pro đưa được âm thanh máy và SoundPad vào mic (cần tự cài cáp âm thanh ảo, ví dụ VB-CABLE).",
+    "Line2D (mới): avatar 2D cho streamer, cử động theo webcam, micro hoặc chuột, có phím biểu cảm Ctrl+Alt+1 đến 9. Mở tệp .line2d xuất từ iDraw, có sẵn avatar mẫu.",
+    "Line2D: phát sang OBS với nền trong suốt; bản Pro phát được qua «K-Konvert Virtual Camera» trên màu nền tự chọn."
   ],
-  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.3/K-Konvert-1.0.3.zip",
-  "sha256": "f54ab1fcc5c0b8861524e56378cd37db5a89fdb0f343d684e3a1830dda3c410b",
-  "size": 146760715,
-  "sig": "MxOJjdnYoiz09b4vpoq1Udax4vZUNR7fM-F_RD02sk6U-KstPoK85SFHyK4Pi49mfYDhB-yPHIycfBO6RIb_AA"
+  "url": "https://github.com/HeriSoft/K-Konvert/releases/download/v1.0.4/K-Konvert-1.0.4.zip",
+  "sha256": "a11fdd21e262b856199bb1510218a3e9b31d917a0554959162246b39ea55466f",
+  "size": 154605881,
+  "sig": "a9f7fuPopChk4fUot_MhnyKJeHPy69OGSj2zknEW1jXl8qFsRUpU650BXVT0P301x-6zVcslqA9IumU5Pp8bBA"
 }
